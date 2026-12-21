@@ -221,53 +221,6 @@
       "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1787306198490-1787306427064-IMG-1791.jpeg",
       "updatedAt": "2026-11-03T19:36:18.034Z"
     },
-    "1795386951970": {
-      "name": "Hoodie oversize crops",
-      "price": 3000,
-      "description": "",
-      "category": "",
-      "stock": 0,
-      "featured": false,
-      "availableColors": [
-        "رمادي"
-      ],
-      "availableSizes": [
-        "S"
-      ],
-      "ageRanges": [],
-      "colorImages": {},
-      "sizeGuide": {
-        "enabled": false,
-        "guide": {}
-      },
-      "createdAt": "2026-11-22T22:35:51.970Z",
-      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1795386951970-1795387250539-IMG-4067.jpeg",
-      "updatedAt": "2026-11-22T23:06:31.650Z"
-    },
-    "1795387268068": {
-      "name": "Hoodie oversize crops ",
-      "price": 3000,
-      "description": "",
-      "category": "",
-      "stock": 0,
-      "featured": false,
-      "availableColors": [
-        "أحمر"
-      ],
-      "availableSizes": [
-        "S",
-        "M"
-      ],
-      "ageRanges": [],
-      "colorImages": {},
-      "sizeGuide": {
-        "enabled": false,
-        "guide": {}
-      },
-      "createdAt": "2026-11-22T22:41:08.068Z",
-      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1795387268068-1795387319154-IMG-3837.jpeg",
-      "updatedAt": "2026-11-22T22:42:22.108Z"
-    },
     "1795387345739": {
       "name": "Hoodie oversize ",
       "price": 2500,
@@ -294,19 +247,20 @@
       "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1795387345739-1795387395255-IMG-3866.jpeg",
       "updatedAt": "2026-11-22T23:06:51.466Z"
     },
-    "1795387426529": {
-      "name": "Hoodie oversize ",
-      "price": 2500,
+    "1796495829108": {
+      "name": "Hoodies cropped ",
+      "price": 2900,
       "description": "",
       "category": "",
       "stock": 0,
       "featured": false,
       "availableColors": [
-        "وردي"
+        "أسود"
       ],
       "availableSizes": [
-        "XL",
-        "XXL"
+        "S",
+        "M",
+        "L"
       ],
       "ageRanges": [],
       "colorImages": {},
@@ -314,18 +268,127 @@
         "enabled": false,
         "guide": {}
       },
-      "createdAt": "2026-11-22T22:43:46.529Z",
-      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1795387426529-1795387465207-IMG-3876.jpeg",
-      "updatedAt": "2026-11-22T23:07:07.102Z"
+      "createdAt": "2026-12-05T18:37:09.108Z",
+      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1796495829108-1797860741336-IMG-4742.jpeg",
+      "updatedAt": "2026-12-21T13:47:53.799Z"
+    },
+    "1797860801932": {
+      "name": "",
+      "price": 0,
+      "description": "",
+      "category": "",
+      "stock": 0,
+      "featured": false,
+      "availableColors": [],
+      "availableSizes": [],
+      "ageRanges": [],
+      "colorImages": {},
+      "sizeGuide": {
+        "enabled": false,
+        "guide": {}
+      },
+      "createdAt": "2026-12-21T13:46:41.932Z"
+    },
+    "1797860878326": {
+      "name": "Hoodie cropped ",
+      "price": 2900,
+      "description": "",
+      "category": "",
+      "stock": 0,
+      "featured": false,
+      "availableColors": [
+        "أبيض"
+      ],
+      "availableSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "ageRanges": [],
+      "colorImages": {},
+      "sizeGuide": {
+        "enabled": false,
+        "guide": {}
+      },
+      "createdAt": "2026-12-21T13:47:58.326Z",
+      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1797860878326-1797860924097-IMG-4758.jpeg",
+      "updatedAt": "2026-12-21T13:49:05.879Z"
+    },
+    "1797860955447": {
+      "name": "Hoodie cropped ",
+      "price": 2900,
+      "description": "",
+      "category": "",
+      "stock": 0,
+      "featured": false,
+      "availableColors": [
+        "Beige clair"
+      ],
+      "availableSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "ageRanges": [],
+      "colorImages": {},
+      "sizeGuide": {
+        "enabled": false,
+        "guide": {}
+      },
+      "createdAt": "2026-12-21T13:49:15.447Z",
+      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1797860955447-1797860981624-IMG-4752.jpeg",
+      "updatedAt": "2026-12-21T13:50:24.120Z"
+    },
+    "1797861028965": {
+      "name": "LONG SLEEVE BOXX (320 gsm)",
+      "price": 3200,
+      "description": "",
+      "category": "",
+      "stock": 0,
+      "featured": false,
+      "availableColors": [
+        "أسود"
+      ],
+      "availableSizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "ageRanges": [],
+      "colorImages": {},
+      "sizeGuide": {
+        "enabled": false,
+        "guide": {}
+      },
+      "createdAt": "2026-12-21T13:50:28.965Z",
+      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1797861028965-1797861081419-IMG-4782.jpeg",
+      "updatedAt": "2026-12-21T13:53:28.834Z"
+    },
+    "1797861220760": {
+      "name": "",
+      "price": 0,
+      "description": "",
+      "category": "",
+      "stock": 0,
+      "featured": false,
+      "availableColors": [],
+      "availableSizes": [],
+      "ageRanges": [],
+      "colorImages": {},
+      "sizeGuide": {
+        "enabled": false,
+        "guide": {}
+      },
+      "createdAt": "2026-12-21T13:53:40.760Z"
     }
   },
   "PRODUCT_ORDER": {
     "1778238518007": 6,
     "1787306198490": 1,
-    "1795386951970": 2,
-    "1795387268068": 3,
     "1795387345739": 4,
-    "1795387426529": 5
+    "1796495829108": 2
   },
   "DELIVERY_PRICES": {
     "01 - أدرار": {
