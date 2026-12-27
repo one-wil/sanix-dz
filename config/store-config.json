@@ -255,74 +255,8 @@
       "stock": 0,
       "featured": false,
       "availableColors": [
-        "أسود"
-      ],
-      "availableSizes": [
-        "S",
-        "M",
-        "L"
-      ],
-      "ageRanges": [],
-      "colorImages": {},
-      "sizeGuide": {
-        "enabled": false,
-        "guide": {}
-      },
-      "createdAt": "2026-12-05T18:37:09.108Z",
-      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1796495829108-1797860741336-IMG-4742.jpeg",
-      "updatedAt": "2026-12-21T13:47:53.799Z"
-    },
-    "1797860801932": {
-      "name": "",
-      "price": 0,
-      "description": "",
-      "category": "",
-      "stock": 0,
-      "featured": false,
-      "availableColors": [],
-      "availableSizes": [],
-      "ageRanges": [],
-      "colorImages": {},
-      "sizeGuide": {
-        "enabled": false,
-        "guide": {}
-      },
-      "createdAt": "2026-12-21T13:46:41.932Z"
-    },
-    "1797860878326": {
-      "name": "Hoodie cropped ",
-      "price": 2900,
-      "description": "",
-      "category": "",
-      "stock": 0,
-      "featured": false,
-      "availableColors": [
-        "أبيض"
-      ],
-      "availableSizes": [
-        "S",
-        "M",
-        "L",
-        "XL"
-      ],
-      "ageRanges": [],
-      "colorImages": {},
-      "sizeGuide": {
-        "enabled": false,
-        "guide": {}
-      },
-      "createdAt": "2026-12-21T13:47:58.326Z",
-      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1797860878326-1797860924097-IMG-4758.jpeg",
-      "updatedAt": "2026-12-21T13:49:05.879Z"
-    },
-    "1797860955447": {
-      "name": "Hoodie cropped ",
-      "price": 2900,
-      "description": "",
-      "category": "",
-      "stock": 0,
-      "featured": false,
-      "availableColors": [
+        "أبيض",
+        "أسود",
         "Beige clair"
       ],
       "availableSizes": [
@@ -332,23 +266,106 @@
         "XL"
       ],
       "ageRanges": [],
-      "colorImages": {},
+      "colorImages": {
+        "أبيض": {
+          "images": [
+            "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1796495829108-أبيض-1798404822847-5821.jpg"
+          ],
+          "ageRanges": [
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "S"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "M"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "L"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "XL"
+            }
+          ]
+        },
+        "أسود": {
+          "images": [
+            "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1796495829108-أسود-1798404874106-5818.jpg"
+          ],
+          "ageRanges": [
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "S"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "M"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "L"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "XL"
+            }
+          ]
+        },
+        "Beige clair": {
+          "images": [
+            "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1796495829108-Beige%20clair-1798404919674-5824.jpg"
+          ],
+          "ageRanges": [
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "S"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "M"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "L"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "XL"
+            }
+          ]
+        }
+      },
       "sizeGuide": {
         "enabled": false,
         "guide": {}
       },
-      "createdAt": "2026-12-21T13:49:15.447Z",
-      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1797860955447-1797860981624-IMG-4752.jpeg",
-      "updatedAt": "2026-12-21T13:50:24.120Z"
+      "createdAt": "2026-12-05T18:37:09.108Z",
+      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1796495829108-1798405451799-5821.jpg",
+      "updatedAt": "2026-12-27T21:04:22.821Z"
     },
     "1797861028965": {
       "name": "LONG SLEEVE BOXX (320 gsm)",
-      "price": 3200,
+      "price": 2900,
       "description": "",
       "category": "",
       "stock": 0,
       "featured": false,
       "availableColors": [
+        "أبيض",
         "أسود"
       ],
       "availableSizes": [
@@ -357,31 +374,141 @@
         "L"
       ],
       "ageRanges": [],
-      "colorImages": {},
+      "colorImages": {
+        "أبيض": {
+          "images": [
+            "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1797861028965-أبيض-1798405566938-5836.jpg"
+          ],
+          "ageRanges": [
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "S"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "M"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "L"
+            }
+          ]
+        },
+        "أسود": {
+          "images": [
+            "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1797861028965-أسود-1798405608322-5834.jpg"
+          ],
+          "ageRanges": [
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "S"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "M"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "L"
+            }
+          ]
+        }
+      },
       "sizeGuide": {
         "enabled": false,
         "guide": {}
       },
       "createdAt": "2026-12-21T13:50:28.965Z",
-      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1797861028965-1797861081419-IMG-4782.jpeg",
-      "updatedAt": "2026-12-21T13:53:28.834Z"
+      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1797861028965-1798405514538-5836.jpg",
+      "updatedAt": "2026-12-27T21:07:33.249Z"
     },
-    "1797861220760": {
-      "name": "",
-      "price": 0,
+    "1798405736491": {
+      "name": "Baggy joggers simple",
+      "price": 2200,
       "description": "",
       "category": "",
       "stock": 0,
       "featured": false,
-      "availableColors": [],
-      "availableSizes": [],
+      "availableColors": [
+        "أسود",
+        "وردي"
+      ],
+      "availableSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "ageRanges": [],
-      "colorImages": {},
+      "colorImages": {
+        "أسود": {
+          "images": [
+            "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1798405736491-أسود-1798405913023-5838.jpg"
+          ],
+          "ageRanges": [
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "S"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "M"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "L"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "XL"
+            }
+          ]
+        },
+        "وردي": {
+          "images": [
+            "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1798405736491-وردي-1798405980357-5831.png"
+          ],
+          "ageRanges": [
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "S"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "M"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "L"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "XL"
+            }
+          ]
+        }
+      },
       "sizeGuide": {
         "enabled": false,
         "guide": {}
       },
-      "createdAt": "2026-12-21T13:53:40.760Z"
+      "createdAt": "2026-12-27T21:08:56.491Z",
+      "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1798405736491-1798405783829-5831.png",
+      "updatedAt": "2026-12-27T21:10:51.640Z"
     }
   },
   "PRODUCT_ORDER": {
@@ -646,17 +773,17 @@
   "DISCOUNTS": {
     "enableQuantityDiscount": true,
     "minQuantityForDiscount": 2,
-    "discountPerItem": 500,
+    "discountPerItem": 150,
     "discountScope": "selected",
     "discountProducts": [
-      1787306198490
+      1796495829108
     ],
-    "enablePromotionalDiscount": false,
-    "promotionalDiscountPercent": 16,
+    "enablePromotionalDiscount": true,
+    "promotionalDiscountPercent": 11,
     "promotionalDiscountedPrice": null,
     "promoDiscountScope": "selected",
     "promoDiscountProducts": [
-      1787306198490
+      1798405736491
     ]
   },
   "STORE_INFO": {
