@@ -535,7 +535,7 @@
       },
       "createdAt": "2026-12-27T21:08:56.491Z",
       "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1798405736491-1798405783829-5831.png",
-      "updatedAt": "2026-12-27T21:32:10.362Z"
+      "updatedAt": "2026-12-27T21:34:46.980Z"
     }
   },
   "PRODUCT_ORDER": {
@@ -802,12 +802,13 @@
   "DISCOUNTS": {
     "enableQuantityDiscount": true,
     "minQuantityForDiscount": 2,
-    "discountPerItem": 150,
+    "discountPerItem": 200,
     "discountScope": "selected",
     "discountProducts": [
-      1796495829108
+      1796495829108,
+      1798405736491
     ],
-    "enablePromotionalDiscount": true,
+    "enablePromotionalDiscount": false,
     "promotionalDiscountPercent": 11,
     "promotionalDiscountedPrice": null,
     "promoDiscountScope": "selected",
