@@ -442,7 +442,7 @@ const STORE_CONFIG = {
       "featured": false,
       "availableColors": [
         "أسود",
-        "وردي"
+        "رمادي"
       ],
       "availableSizes": [
         "S",
@@ -505,6 +505,33 @@ const STORE_CONFIG = {
               "size": "XL"
             }
           ]
+        },
+        "رمادي": {
+          "images": [
+            "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1798405736491-رمادي-1798407153118-5831.png"
+          ],
+          "ageRanges": [
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "S"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "M"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "L"
+            },
+            {
+              "ageFrom": " ",
+              "ageTo": " ",
+              "size": "XL"
+            }
+          ]
         }
       },
       "sizeGuide": {
@@ -513,7 +540,7 @@ const STORE_CONFIG = {
       },
       "createdAt": "2026-12-27T21:08:56.491Z",
       "image": "https://raw.githubusercontent.com/one-wil/sanix-dz/main/images/product-1798405736491-1798405783829-5831.png",
-      "updatedAt": "2026-12-27T21:10:51.640Z"
+      "updatedAt": "2026-12-27T21:32:10.362Z"
     }
   },
   "PRODUCT_ORDER": {
